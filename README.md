@@ -95,8 +95,8 @@ python -m hos.data.datasets.epick ./datasets/epick_visor_coco_hos/annotations/tr
 Download our pre-trained weights into `checkpoints\` folder to run evaluation or demo code:
 ```
 mkdir checkpoints && cd checkpoints
-wget -O model_final_hos.pth https://www.dropbox.com/s/bfu94fpft2wi5sn/model_final_hos.pth?dl=0
-wget -O model_final_active.pth https://www.dropbox.com/s/j2tsvjgneyaggy4/model_final_active.pth?dl=0
+wget -O model_final_hos.pth [https://www.dropbox.com/s/bfu94fpft2wi5sn/model_final_hos.pth?dl=0](https://www.dropbox.com/scl/fi/0jl9a65y2a65olb14da82/model_final_hos.pth?rlkey=hvzvwm22b3ge3ow8b7pejmj5x&st=rbfyfqcz&dl=0)
+wget -O model_final_active.pth [https://www.dropbox.com/s/j2tsvjgneyaggy4/model_final_active.pth?dl=0](https://www.dropbox.com/scl/fi/equwizd4y77yy1m9ku48c/model_final_active.pth?rlkey=988cc9xybadblat8ttr1o2kkc&st=ukshwa85&dl=0)
 cd ..
 ```
 
